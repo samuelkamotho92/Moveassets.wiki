@@ -1,0 +1,4 @@
+The purge utility allows you to permanently delete any soft-deleted records in the database. In general, we recommend against this, as one of the primary benefits of using Assets tracking is that you maintain a long-standing history of assets, people, and their relationships (even if those assets, people and relationships don't exist anymore) - but we understand that sometimes an import goes badly, or you need to start over.
+
+![purge deleted](https://user-images.githubusercontent.com/57526446/190967407-923bb5d0-23a0-4f86-9d8a-456387e421b4.png)
+To purge your deleted records, type "DELETE" into the confirmation box and click "Purge Deleted Records".
