@@ -1,0 +1,1 @@
+In Assets tracking the license importer has been merged into the universal importer
